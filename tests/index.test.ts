@@ -76,7 +76,7 @@ describe('@wondelai/pl-najem-terminy', () => {
       cwd: `${import.meta.dir}/..`,
       encoding: 'utf8',
     });
-    const parsed = JSON.parse(out) as { finalDeadlineDateIso: string };
-    expect(parsed.finalDeadlineDateIso).toBe('2026-12-28');
+    const parsed: unknown = JSON.parse(out);
+    expect(parsed).toMatchObject({ finalDeadlineDateIso: '2026-12-28' });
   });
 });
