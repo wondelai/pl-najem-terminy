@@ -1,0 +1,48 @@
+{
+  "name": "@wondelai/pl-najem-terminy",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript library & CLI for Polish residential lease rules (art. 8a rent cap, art. 6 deposit indexation, 8.5%/12.5% ryczałt) and KPC/KPA court deadlines.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "homepage": "https://czynszojad.pl/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wondelai/pl-najem-terminy.git"
+  },
+  "keywords": [
+    "poland",
+    "polish-law",
+    "najem",
+    "czynsz",
+    "kaucja",
+    "ryczalt",
+    "kpc",
+    "kpa",
+    "terminy",
+    "awizo",
+    "sygnatura",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "bin": {
+    "pl-najem-terminy": "./bin/pl-najem-terminy.mjs"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "oxlint",
+    "check": "tsc --noEmit",
+    "test": "bun test",
+    "verify": "bun run --parallel lint check test"
+  },
+  "devDependencies": {
+    "@cloudflare/oxlint-config": "^0.2.0",
+    "@types/bun": "1.4.5",
+    "@types/node": "^25.0.2",
+    "oxlint": "^1.95.0",
+    "tsrs": "7.1.0-beta.tsrs5",
+    "typescript": "^5.9.3"
+  }
+}
