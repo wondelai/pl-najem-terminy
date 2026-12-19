@@ -4,7 +4,7 @@
   "description": "Zero-dependency TypeScript library & CLI for Polish residential lease rules (art. 8a rent cap, art. 6 deposit indexation, 8.5%/12.5% ryczałt) and KPC/KPA court deadlines.",
   "license": "MIT",
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "homepage": "https://czynszojad.pl/",
   "repository": {
     "type": "git",
@@ -32,17 +32,15 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "lint": "oxlint",
-    "check": "tsc --noEmit",
+    "lint": "bun lint",
+    "check": "bun check --no-script",
     "test": "bun test",
     "verify": "bun run --parallel lint check test"
   },
   "devDependencies": {
-    "@cloudflare/oxlint-config": "^0.2.0",
-    "@types/bun": "1.4.5",
+    "@cloudflare/oxlint-config": "^0.3.0",
+    "@types/bun": "1.5.0",
     "@types/node": "^25.0.2",
-    "oxlint": "^1.95.0",
-    "tsrs": "7.1.0-beta.tsrs5",
-    "typescript": "^5.9.3"
+    "oxlint": "^1.98.0"
   }
 }
